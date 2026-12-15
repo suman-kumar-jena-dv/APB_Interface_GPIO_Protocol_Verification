@@ -1,0 +1,21 @@
+# Editor temporary files
+.*.sw*
+
+# Simulation logs and waveforms
+*.log
+*.vcd
+*.fsdb
+*.wlf
+*.vpd
+transcript
+
+# Questa generated files
+**/work/
+
+# VCS generated files
+**/simv
+**/simv.daidir/
+**/csrc/
+**/ucli.key
+**/vc_hdrs.*
+
